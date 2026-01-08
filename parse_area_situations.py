@@ -14,7 +14,7 @@ from typing import Dict, List, Tuple, Optional
 DB_CONFIG = {
     "dbname": "maintenance",
     "user": "postgres",
-    "password": "mot_de_passe",
+    "password": "mot_de_passe_db",
     "host": "localhost",
     "port": 5432
 }
