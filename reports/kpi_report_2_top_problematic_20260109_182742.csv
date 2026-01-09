@@ -1,0 +1,11 @@
+Site Name;Area;Issue Count;Issue Types
+Garin Maillam;Bermo;1;PANELS_MISSING_OR_BROKEN
+Maradi main;Maradi;1;OFF_SERVICE
+Site2;Bermo;1;WATER_TAPS_BROKEN
+Toudou;Bermo;1;LEAKING_TANK
+Town C reported 6 months ago;Maradi;1;WATER_QUALITY_POOR
+Town D E50 error;Maradi;1;CONTROLLER_ERROR
+Town Y;Maradi;1;PANELS_MISSING_OR_BROKEN
+Village C;Zinder;1;PANELS_MISSING_OR_BROKEN
+Village D, leaking since 1 year ago;Zinder;1;LEAKING_TANK
+Village F;Zinder;1;SECURITY_GUARD_PROBLEM

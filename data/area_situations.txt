@@ -1,0 +1,67 @@
+Bermo area
+Site off service:
+- Bermo centre, controller E50 error 2 months ago
+- Naguida: poor water quality reported 1 week ago
+- Garin Maillam without fence
+
+Panels missing/broken Sites:
+- Naguida - 3 panels broken, 8 days ago
+- Garin Maillam
+- Toudou leaking tank also
+
+Leaking Tank:
+- Toudou
+- Another site with security guard problem
+
+Water taps broken:
+- Site1 in Bermo, taps broken 3 months ago
+- Site2
+
+Zinder area
+Site off service:
+- Zinder centre
+- Village A: controller E56 error
+- Village B poor water quality 5 days ago
+
+Panels missing/broken Sites:
+- Village A - panels missing
+- Village C
+
+Leaking Tank:
+- Village D, leaking since 1 year ago
+
+Security guard problem:
+- Village E guard issue reported 2 weeks ago
+- Village F
+
+Fence missing:
+- Village G without fence
+- Village H
+
+Maradi area
+Site off service:
+- Maradi main
+- Town X: water quality poor
+
+Panels missing/broken Sites:
+- Town X - 2 panels broken 4 months ago
+- Town Y
+
+Leaking Tank:
+- Town Z leaking tank
+
+Water taps broken:
+- Town A, taps broken
+- Town B controller error 10 days ago
+
+Poor water quality:
+- Town C reported 6 months ago
+
+Controller error:
+- Town D E50 error
+
+Security guard problem:
+- Town E village chief issue
+
+Fence missing:
+- Town F without fence 1 month ago
